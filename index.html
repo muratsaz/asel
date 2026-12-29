@@ -47,7 +47,9 @@
       align-items: center;
       justify-content: center;
       gap: 14px;
-      background: radial-gradient(circle at 50% 48%, rgba(28, 7, 18, 0.88), rgba(4, 2, 6, 0.96) 72%);
+      background:
+        radial-gradient(circle at 22% 18%, rgba(255, 176, 104, 0.16), transparent 52%),
+        radial-gradient(circle at 50% 48%, rgba(48, 16, 26, 0.86), rgba(5, 5, 5, 0.96) 72%);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       cursor: pointer;
@@ -65,8 +67,8 @@
     .intro-heart {
       width: 28px;
       height: 28px;
-      fill: rgba(255, 255, 255, 0.92);
-      filter: drop-shadow(0 0 16px rgba(255, 210, 230, 0.45));
+      fill: rgba(255, 176, 180, 0.95);
+      filter: drop-shadow(0 0 18px rgba(246, 112, 146, 0.58));
       animation: gentlePulse 2.8s ease-in-out infinite;
     }
 
@@ -75,8 +77,8 @@
       font-style: italic;
       font-size: clamp(20px, 2.4vw, 28px);
       letter-spacing: 0.10em;
-      color: rgba(255, 248, 252, 0.92);
-      text-shadow: 0 0 24px rgba(255, 220, 238, 0.25);
+      color: rgba(250, 228, 196, 0.96);
+      text-shadow: 0 0 24px rgba(255, 176, 104, 0.32), 0 2px 12px rgba(0, 0, 0, 0.85);
     }
 
     .intro-hint {
@@ -84,7 +86,8 @@
       font-size: 12px;
       letter-spacing: 0.28em;
       text-transform: uppercase;
-      color: rgba(255, 240, 248, 0.42);
+      color: rgba(255, 206, 130, 0.58);
+      text-shadow: 0 0 14px rgba(255, 176, 104, 0.22);
       margin-top: 6px;
     }
 
